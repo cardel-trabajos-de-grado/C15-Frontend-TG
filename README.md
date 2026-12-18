@@ -14,7 +14,9 @@ Aplicación móvil en Ionic y Angular con el registro y el ingreso de usuarios d
 
 ## De qué trata
 
-El trabajo desarrolla un prototipo de sistema de recomendación para rutinas de ejercicio cardiovascular. Este repositorio cubre la autenticación del cliente móvil. No contiene pantallas de rutinas ni de recomendaciones, y no llama a los servicios de [C15-Backend](https://github.com/cardel-trabajos-de-grado/C15-Backend): se comunica solo con Firebase.
+El trabajo desarrolla un prototipo de sistema de recomendación que sugiere rutinas de ejercicio a personas con problemas cardiovasculares. Los resultados están en [C15-Backend](https://github.com/cardel-trabajos-de-grado/C15-Backend).
+
+Este repositorio cubre la autenticación del cliente móvil. No contiene pantallas de rutinas ni de recomendaciones, y no llama a los servicios del backend: se comunica solo con Firebase.
 
 ## Cómo funciona
 
@@ -59,6 +61,11 @@ Para Android, después de `npm run build`:
 npx cap sync android
 npx cap open android
 ```
+
+## Limitaciones
+
+- El documento del trabajo describe una aplicación web y deja la versión móvil como trabajo futuro, de modo que esta aplicación no es la que se evaluó.
+- Las páginas `home` y `admin` no tienen contenido propio.
 
 ## Licencia
 

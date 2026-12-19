@@ -11,6 +11,7 @@ Aplicación móvil en Ionic y Angular con el registro y el ingreso de usuarios d
 | Año | 2021 |
 | Repositorios del trabajo | [C15-Backend](https://github.com/cardel-trabajos-de-grado/C15-Backend): servicios en Django<br>[C15-Frontend-TG](https://github.com/cardel-trabajos-de-grado/C15-Frontend-TG): aplicación móvil en Ionic |
 | Repositorio original | [PaolaLenis/Frontend-TG](https://github.com/PaolaLenis/Frontend-TG) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C15-activelife-web/ |
 
 ## De qué trata
 
